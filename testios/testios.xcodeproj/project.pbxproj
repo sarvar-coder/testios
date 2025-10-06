@@ -15,6 +15,25 @@
 		5EF695132E900F6D00D30855 /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF695122E900F6D00D30855 /* MapView.swift */; };
 		5EF695152E90155500D30855 /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF695142E90155500D30855 /* LocationManager.swift */; };
 		5EF695192E90192200D30855 /* MapviewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF695182E90192200D30855 /* MapviewModel.swift */; };
+		5EF6951E2E91922000D30855 /* ImageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF6951D2E91922000D30855 /* ImageManager.swift */; };
+		5EF695272E91A61E00D30855 /* TripPanelViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF695262E91A61E00D30855 /* TripPanelViewController.swift */; };
+		5EF6952B2E91B41600D30855 /* Detents+Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF6952A2E91B41600D30855 /* Detents+Ext.swift */; };
+		5EF6952D2E9200CA00D30855 /* PaymnetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF6952C2E9200CA00D30855 /* PaymnetView.swift */; };
+		5EF6952F2E920FDB00D30855 /* UIColor+Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF6952E2E920FDB00D30855 /* UIColor+Ext.swift */; };
+		5EF695332E92169500D30855 /* AddressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF695322E92169500D30855 /* AddressView.swift */; };
+		5EF695392E921EBB00D30855 /* TaxiType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF695382E921EBB00D30855 /* TaxiType.swift */; };
+		5EF6953B2E921FE400D30855 /* TaxitypeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF6953A2E921FE400D30855 /* TaxitypeView.swift */; };
+		5EF6953E2E9220D000D30855 /* TaxiTypeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF6953D2E9220D000D30855 /* TaxiTypeViewModel.swift */; };
+		5EF695402E9229F300D30855 /* RideCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF6953F2E9229F300D30855 /* RideCardView.swift */; };
+		5EF695422E92583400D30855 /* UIStackView+Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF695412E92583400D30855 /* UIStackView+Ext.swift */; };
+		5EF695442E9271C800D30855 /* WriteCommentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF695432E9271C800D30855 /* WriteCommentView.swift */; };
+		5EF695462E92758600D30855 /* ServiceCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF695452E92758600D30855 /* ServiceCardView.swift */; };
+		5EF6954B2E929C1F00D30855 /* GradientButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF695482E929C1F00D30855 /* GradientButton.swift */; };
+		5EF6954C2E929C1F00D30855 /* TextFieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF695492E929C1F00D30855 /* TextFieldView.swift */; };
+		5EF695502E929DE500D30855 /* Option.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF6954F2E929DE500D30855 /* Option.swift */; };
+		5EF695532E929E1600D30855 /* SwitchOptionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF695522E929E1600D30855 /* SwitchOptionCell.swift */; };
+		5EF695552E929E2E00D30855 /* CheckboxOptionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF695542E929E2E00D30855 /* CheckboxOptionCell.swift */; };
+		5EF695592E929E6D00D30855 /* OptionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF695582E929E6D00D30855 /* OptionViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -28,6 +47,25 @@
 		5EF695122E900F6D00D30855 /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
 		5EF695142E90155500D30855 /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
 		5EF695182E90192200D30855 /* MapviewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapviewModel.swift; sourceTree = "<group>"; };
+		5EF6951D2E91922000D30855 /* ImageManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageManager.swift; sourceTree = "<group>"; };
+		5EF695262E91A61E00D30855 /* TripPanelViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripPanelViewController.swift; sourceTree = "<group>"; };
+		5EF6952A2E91B41600D30855 /* Detents+Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Detents+Ext.swift"; sourceTree = "<group>"; };
+		5EF6952C2E9200CA00D30855 /* PaymnetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaymnetView.swift; sourceTree = "<group>"; };
+		5EF6952E2E920FDB00D30855 /* UIColor+Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+Ext.swift"; sourceTree = "<group>"; };
+		5EF695322E92169500D30855 /* AddressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddressView.swift; sourceTree = "<group>"; };
+		5EF695382E921EBB00D30855 /* TaxiType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaxiType.swift; sourceTree = "<group>"; };
+		5EF6953A2E921FE400D30855 /* TaxitypeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaxitypeView.swift; sourceTree = "<group>"; };
+		5EF6953D2E9220D000D30855 /* TaxiTypeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaxiTypeViewModel.swift; sourceTree = "<group>"; };
+		5EF6953F2E9229F300D30855 /* RideCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideCardView.swift; sourceTree = "<group>"; };
+		5EF695412E92583400D30855 /* UIStackView+Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIStackView+Ext.swift"; sourceTree = "<group>"; };
+		5EF695432E9271C800D30855 /* WriteCommentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WriteCommentView.swift; sourceTree = "<group>"; };
+		5EF695452E92758600D30855 /* ServiceCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceCardView.swift; sourceTree = "<group>"; };
+		5EF695482E929C1F00D30855 /* GradientButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradientButton.swift; sourceTree = "<group>"; };
+		5EF695492E929C1F00D30855 /* TextFieldView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextFieldView.swift; sourceTree = "<group>"; };
+		5EF6954F2E929DE500D30855 /* Option.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Option.swift; sourceTree = "<group>"; };
+		5EF695522E929E1600D30855 /* SwitchOptionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwitchOptionCell.swift; sourceTree = "<group>"; };
+		5EF695542E929E2E00D30855 /* CheckboxOptionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckboxOptionCell.swift; sourceTree = "<group>"; };
+		5EF695582E929E6D00D30855 /* OptionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OptionViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -60,14 +98,13 @@
 		5EF695002E8FF7C200D30855 /* testios */ = {
 			isa = PBXGroup;
 			children = (
-				5EF695102E900F4900D30855 /* map */,
+				5EF6954D2E929DC300D30855 /* option */,
+				5EF6951A2E918F8E00D30855 /* app */,
 				5EF695072E8FF7C500D30855 /* core */,
-				5EF694F92E8FF7C200D30855 /* AppDelegate.swift */,
-				5EF694FA2E8FF7C200D30855 /* Assets.xcassets */,
 				5EF694FB2E8FF7C200D30855 /* Info.plist */,
-				5EF694FD2E8FF7C200D30855 /* LaunchScreen.storyboard */,
-				5EF694FE2E8FF7C200D30855 /* SceneDelegate.swift */,
-				5EF694FF2E8FF7C200D30855 /* MainViewController.swift */,
+				5EF6951B2E918FB700D30855 /* main */,
+				5EF695102E900F4900D30855 /* map */,
+				5EF695222E91A45400D30855 /* trip */,
 			);
 			path = testios;
 			sourceTree = "<group>";
@@ -75,7 +112,9 @@
 		5EF695072E8FF7C500D30855 /* core */ = {
 			isa = PBXGroup;
 			children = (
+				5EF695362E921EA200D30855 /* domain  */,
 				5EF6950A2E8FF7E900D30855 /* utils */,
+				5EF6954A2E929C1F00D30855 /* views */,
 			);
 			path = core;
 			sourceTree = "<group>";
@@ -84,6 +123,10 @@
 			isa = PBXGroup;
 			children = (
 				5EF695142E90155500D30855 /* LocationManager.swift */,
+				5EF6951D2E91922000D30855 /* ImageManager.swift */,
+				5EF6952A2E91B41600D30855 /* Detents+Ext.swift */,
+				5EF6952E2E920FDB00D30855 /* UIColor+Ext.swift */,
+				5EF695412E92583400D30855 /* UIStackView+Ext.swift */,
 			);
 			path = utils;
 			sourceTree = "<group>";
@@ -91,7 +134,6 @@
 		5EF695102E900F4900D30855 /* map */ = {
 			isa = PBXGroup;
 			children = (
-				5EF695172E90190C00D30855 /* service */,
 				5EF695162E9018A100D30855 /* viewModels */,
 				5EF695112E900F5200D30855 /* views */,
 			);
@@ -114,11 +156,106 @@
 			path = viewModels;
 			sourceTree = "<group>";
 		};
-		5EF695172E90190C00D30855 /* service */ = {
+		5EF6951A2E918F8E00D30855 /* app */ = {
 			isa = PBXGroup;
 			children = (
+				5EF694F92E8FF7C200D30855 /* AppDelegate.swift */,
+				5EF694FD2E8FF7C200D30855 /* LaunchScreen.storyboard */,
+				5EF694FA2E8FF7C200D30855 /* Assets.xcassets */,
+				5EF694FE2E8FF7C200D30855 /* SceneDelegate.swift */,
 			);
-			path = service;
+			path = app;
+			sourceTree = "<group>";
+		};
+		5EF6951B2E918FB700D30855 /* main */ = {
+			isa = PBXGroup;
+			children = (
+				5EF694FF2E8FF7C200D30855 /* MainViewController.swift */,
+			);
+			path = main;
+			sourceTree = "<group>";
+		};
+		5EF695222E91A45400D30855 /* trip */ = {
+			isa = PBXGroup;
+			children = (
+				5EF6953C2E9220BF00D30855 /* viewModel */,
+				5EF695232E91A45C00D30855 /* views */,
+				5EF695262E91A61E00D30855 /* TripPanelViewController.swift */,
+			);
+			path = trip;
+			sourceTree = "<group>";
+		};
+		5EF695232E91A45C00D30855 /* views */ = {
+			isa = PBXGroup;
+			children = (
+				5EF6952C2E9200CA00D30855 /* PaymnetView.swift */,
+				5EF695322E92169500D30855 /* AddressView.swift */,
+				5EF6953A2E921FE400D30855 /* TaxitypeView.swift */,
+				5EF6953F2E9229F300D30855 /* RideCardView.swift */,
+				5EF695432E9271C800D30855 /* WriteCommentView.swift */,
+				5EF695452E92758600D30855 /* ServiceCardView.swift */,
+			);
+			path = views;
+			sourceTree = "<group>";
+		};
+		5EF695362E921EA200D30855 /* domain  */ = {
+			isa = PBXGroup;
+			children = (
+				5EF695372E921EA900D30855 /* model */,
+			);
+			path = "domain ";
+			sourceTree = "<group>";
+		};
+		5EF695372E921EA900D30855 /* model */ = {
+			isa = PBXGroup;
+			children = (
+				5EF695382E921EBB00D30855 /* TaxiType.swift */,
+			);
+			path = model;
+			sourceTree = "<group>";
+		};
+		5EF6953C2E9220BF00D30855 /* viewModel */ = {
+			isa = PBXGroup;
+			children = (
+				5EF6953D2E9220D000D30855 /* TaxiTypeViewModel.swift */,
+			);
+			path = viewModel;
+			sourceTree = "<group>";
+		};
+		5EF6954A2E929C1F00D30855 /* views */ = {
+			isa = PBXGroup;
+			children = (
+				5EF695482E929C1F00D30855 /* GradientButton.swift */,
+				5EF695492E929C1F00D30855 /* TextFieldView.swift */,
+			);
+			path = views;
+			sourceTree = "<group>";
+		};
+		5EF6954D2E929DC300D30855 /* option */ = {
+			isa = PBXGroup;
+			children = (
+				5EF695512E929DFE00D30855 /* view */,
+				5EF6954E2E929DD200D30855 /* model */,
+			);
+			path = option;
+			sourceTree = "<group>";
+		};
+		5EF6954E2E929DD200D30855 /* model */ = {
+			isa = PBXGroup;
+			children = (
+				5EF6954F2E929DE500D30855 /* Option.swift */,
+			);
+			path = model;
+			sourceTree = "<group>";
+		};
+		5EF695512E929DFE00D30855 /* view */ = {
+			isa = PBXGroup;
+			children = (
+				5EF695522E929E1600D30855 /* SwitchOptionCell.swift */,
+				5EF695542E929E2E00D30855 /* CheckboxOptionCell.swift */,
+				5EF695582E929E6D00D30855 /* OptionViewController.swift */,
+			);
+			path = view;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -194,12 +331,31 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5EF695422E92583400D30855 /* UIStackView+Ext.swift in Sources */,
+				5EF695402E9229F300D30855 /* RideCardView.swift in Sources */,
+				5EF695272E91A61E00D30855 /* TripPanelViewController.swift in Sources */,
+				5EF6953E2E9220D000D30855 /* TaxiTypeViewModel.swift in Sources */,
 				5EF695012E8FF7C200D30855 /* AppDelegate.swift in Sources */,
+				5EF6952D2E9200CA00D30855 /* PaymnetView.swift in Sources */,
 				5EF695132E900F6D00D30855 /* MapView.swift in Sources */,
+				5EF6952F2E920FDB00D30855 /* UIColor+Ext.swift in Sources */,
+				5EF6951E2E91922000D30855 /* ImageManager.swift in Sources */,
+				5EF6954B2E929C1F00D30855 /* GradientButton.swift in Sources */,
+				5EF695592E929E6D00D30855 /* OptionViewController.swift in Sources */,
+				5EF6954C2E929C1F00D30855 /* TextFieldView.swift in Sources */,
+				5EF695532E929E1600D30855 /* SwitchOptionCell.swift in Sources */,
+				5EF695392E921EBB00D30855 /* TaxiType.swift in Sources */,
+				5EF695502E929DE500D30855 /* Option.swift in Sources */,
+				5EF695552E929E2E00D30855 /* CheckboxOptionCell.swift in Sources */,
+				5EF6952B2E91B41600D30855 /* Detents+Ext.swift in Sources */,
+				5EF6953B2E921FE400D30855 /* TaxitypeView.swift in Sources */,
+				5EF695442E9271C800D30855 /* WriteCommentView.swift in Sources */,
 				5EF695152E90155500D30855 /* LocationManager.swift in Sources */,
 				5EF695022E8FF7C200D30855 /* SceneDelegate.swift in Sources */,
 				5EF695032E8FF7C200D30855 /* MainViewController.swift in Sources */,
 				5EF695192E90192200D30855 /* MapviewModel.swift in Sources */,
+				5EF695332E92169500D30855 /* AddressView.swift in Sources */,
+				5EF695462E92758600D30855 /* ServiceCardView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -227,6 +383,7 @@
 				DEVELOPMENT_TEAM = 386NUBNWC7;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = testios/Info.plist;
+				INFOPLIST_KEY_NSContactsUsageDescription = "This app requires you enable to access your contacts.";
 				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Enable to acces your location.";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Enable to acces your location.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -256,6 +413,7 @@
 				DEVELOPMENT_TEAM = 386NUBNWC7;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = testios/Info.plist;
+				INFOPLIST_KEY_NSContactsUsageDescription = "This app requires you enable to access your contacts.";
 				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Enable to acces your location.";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Enable to acces your location.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
